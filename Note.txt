@@ -13,6 +13,7 @@ original upload GitHub
 
 Add vigorous testing and error handling methods for unknown failures or undesired results (unjust guard quarantine point assignments)
 Error/failures (bug, glitch, crash) systems, prioritization, tracking, tagging, fixing, updating
+threat assesments on errors, bugs, glitches, crashes...
 
 
 video games versions

@@ -59,6 +59,34 @@ weapon types:
 	semi automatic (on threat (specific) unit type change)
 	automatic
 
+damage types:
+	total damage
+	true damage
+	critical
+	amplified
+	modified
+	resisted
+	reduced
+	armor penetration
+	scaling
+	
+	blocked
+	absorbed
+	percentage
+	deflected
+
+	range
+	magical
+	physical
+	mental
+	reactive
+	over time
+	distance
+	on hit
+	collateral
+	targeted
+	proxy
+
 stances:
 	guard
 	custom (unit distances (formation))
@@ -98,6 +126,7 @@ Unit statistics (2/3+ Dimensional?):
 	Health
 	Stamina
 	Mana (3D magic types? Heat, Liquid, Necro, Reanimation, Objects etc)
+	Valor
 	Morale
 	Aura
 	Weight

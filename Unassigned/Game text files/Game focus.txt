@@ -1,8 +1,10 @@
-Tactical grand strategy
-Real time strategy (Bird view, First/3rd person mode)
-Role playing game
+Main focus (Genre)
+	Tactical grand strategy
+	Real time strategy (Birds eye view, First/3rd person mode)
+	Role playing game
+	Anime (modern)
 
-Main focus:
+Main focus (Ingame):
 	Diplomacy / Conflicts / Combat
 	Nation / kingdom building
 	Territory / zone control
@@ -10,7 +12,33 @@ Main focus:
 	Crafting / Acquiring items
 	Creatures / Dungeons / Discovering the world and the domains
 	Online / Multiplayer (Co-op) / Ranked (4 - 12+ players, 1 - 4+ co-op)
-	NPCs AI / Random events
+	Game master(s) / Custom lobbies / Human, AI & Computer controlled character take overs
+	NPCs AI / Computer controlled / Random events
 	Art / Animations / Sound / Programming
 	Massive units manager
 	World generation / procedural
+
+Main focus (General):
+	Game playable by multiple species (Humans, AI...)
+	Console (PC)
+	Controllers (Keyboard & Mouse, Xbox 360 type controller)
+	Customizability (Settings, Options, Optimizations, Modifications, Modules, Compatibility)
+	Accessibility (Colorblindness)
+
+Main focus (Characters):
+	Game master(s) Take over, View as, Controllable
+	Game master(s) character customization
+	Players character customization
+	Character examination / inspections
+
+Main focus (Statistics):
+	Data (Damage numbers, percentile, flat, damage types...)
+	Tooltips
+	Descriptions
+
+Main focus (Customized game settigs):
+	Ranked (stricter rules)
+	Casual
+	Custom (customizable rules)
+	Tournament (esports)
+	Roleplay(? or as custom mode) (Predefined default setting) more strict limited inventory and ingame options

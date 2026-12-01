@@ -46,10 +46,12 @@ Extras
 	Identifying
 	Detecting (outside / cross application influence)
 	Error handling
-	Damage minimization
+	Damage minimization / mitigation, avoidance
 	Recouping losses
 	Small simple gift for errors (unjust restrictions)
-	actively taking advantage of glitch / bugs / errors duping (duplicating items)
+	threat assesments and severity including glitch / bugs / errors depending on certain criterias
+	vulnerability assesments
+	actively taking advantage of glitch / bugs / errors like duping (duplicating items)
 
 Game modes (entire game, all game modes guarding):
 	Offline (verify upon going online, stay offline option)

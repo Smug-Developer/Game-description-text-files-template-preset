@@ -4,15 +4,20 @@ Creator(s) of special items, abilities, spells, species, languages...
 Deity(ies):
 Creator(s) of special buildings, objects, decorations, travel between worlds, time, seasons, cycles(day/night), deaths, guidance (quests, faith/religious trades/offerings)...
 
-Protective Soul(s):
-Creator(s) of the realm, dimensions, universe, worlds, planets, continents, areas, (temporary, similar) personalities, characteristics and characters...
+Soul(s):
+Creator(s) of the realm, dimensions, universe, worlds, planets, continents, areas, characteristics and characters...
 
 Soul(s) types:
 	Main
 	Proxy (Temporary, similar)
 	Protective (Permanent or Temporary, similar)
 
-Heart
+Hearth types:
+	Soul
+	Character
+	Proxy
+
+(temporary, similar) personalities
 
 also referred to as God(s):
 	Nothing: undefined
@@ -84,14 +89,14 @@ Microcomputers (screen, controllers) (Titans)
 
 sometimes associated faith, beliefs/believes, religion and culturous type(s):
 	nothing
-	deeds (deeds towards the alignment, helping others, wars, creating items)
-	trinkets (items to carry share a bond)
-	totems (decoration, ritualistic, offerings, spiritual)
-	offerings (can be ritualistic items, liquids, art etc)
-	sacrifices (can be ritualistic self or others bodies or bodily fluids etc)
-	worship (buildings, decoration, statues, art items)
-	sacred (buildings, decoration, shrines, sanctuaries, statues, art, items)
-	prayers (taking time to communicate)
-	chants (hymns, songs, rythm)
+	deeds (deeds towards the alignment, helping others, wars, creating items...)
+	trinkets (items to carry share a bond...)
+	totems (decoration, ritualistic, offerings, spiritual...)
+	offerings (can be ritualistic items, liquids, art...)
+	sacrifices (can be ritualistic self or others bodies or bodily fluids...)
+	worship (buildings, decoration, statues, art items...)
+	sacred (buildings, decoration, shrines, sanctuaries, statues, art, items...)
+	prayers (taking time to communicate...)
+	chants (hymns, songs, rythm...)
 
 worship and beliefs/believes increasing and or giving additional and or special (unusual, otherwordly, supernatural) powers to whatever is being targeted (limited)

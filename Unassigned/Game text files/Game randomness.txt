@@ -57,9 +57,41 @@ result chance changing random number generation (memory):
 	previous result not special number increase chance of getting defined special number (skewed memory)
 
 physics random number generation:
+	Environmental & actions
 	Rolling a dice, coin flip (8 dice types: D2, D4, D6, D8, D10, D12, D20 (0/1 to 20, (largest number is 20)), D100 (percentile))
-	Rolling a 1 or 0 is sometimes considered a "Critical" roll with something more detailed happening to the diceroller (usually a slight inconvenience)
+	Rolling a 20, 1 or 0 is sometimes considered a "Critical" roll with something more detailed or specific happening (optional guaranteed success or fail, or added modifier)
 	(a dice coming to a stop on its side (tilted) or not equal side is considered a 0, breaking is an error (new dice roll again) and not stopping before limited time (1 minute default) (distance 5 meter default) (floating magnet, dice not coming to a stop etc) is also considered an error
+
+magic random number generation:
+	Self learning & thoughts (image, language, shapes)
+	
+reaction random number generation:
+	Selective & action & enviremental
+
+spiritual/ethereal random number generation:
+
+language random number generation:
+	words, abc...
+	
+rotational/positional random number generation:
+	physics (spin a wheel)
+	creature (bone joints)
+	electrical/plasmic (pointy)
+
+nothing(s) random number generation:
+	creations from nothing(s)
+	rate
+	speed
+	duplicates
+	???
+
+god(s) random number generation:
+	creations from god(s)
+	duplicates
+	removals
+	rate
+	speed
+	definitions
 
 Unique random number generation (memory):
 	Number that has not yet been generated 5 positive, 5 negative
@@ -69,15 +101,38 @@ Unitary random number generation (memory):
 
 
 
+simulated (digital) type randomness (assign conditions):
+	wind
+	reward
+	strength
+	magic
+	dice throw...
 
-sound type randomness (can be translated into numbers):
+procedural type randomness (assign possibilities, genre, ranking):
+	limited possibilities
+	approval
 
+sound type randomness (translate or assign into numbers...):
+	decibel (loudness)
+	frequency
+	sound...
 
+cryptographic type randomness (difficulty rating):
 
-decibel loudness 
+pi type randomness (pattern, choices):
+	last number
+	specified amount
+	newest
 
-frequency 
+color type randomness (translate or assign into numbers...):
+	pattern
+	pale
+	vibrant
+	brightness
+	glow...
 
-
-
-color type randomness (can be translated into numbers):
+shape type randomness (translate or assign into numbers...):
+	outline (triangles)
+	points
+	size
+	...
