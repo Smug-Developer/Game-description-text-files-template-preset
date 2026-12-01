@@ -6,6 +6,17 @@ usages
 broken
 activation
 
+applying
+increasing
+adding
+inverting
+combining
+dispelling
+blocking
+reducing
+lowering
+removing
+
 Enchanting usually characters or items
 	special effects usually increasing statistics
 

@@ -14,7 +14,7 @@ Nothing/Oxygen/Gills/Absorption solar sun
 	Units/Commanders/Lords etc?
 Hybrids (Humanoid hybrids, Harpies, Griffins, Owlbear, Valkyries, Kobolds, Humanoid Dog, Humanoid Android plant, Mechanoid Giant Android etc) <Main focus>
 Creatures (Unassigned) (Hydra, Ogres, Trolls, Cyclops) 
-Voidlings/voidborn (Xer'Sai, Ur-sek etc)
+Voidlings/voidborn/voidwoken (Xer'Sai, Ur-sek etc)
 
 Fauna/Flora
 Aquatics (Jellyfish, Seahorse, Lobsters, Turtles, Mantas, Stingrays, Eels, Urchin, Seals etc)
@@ -182,6 +182,10 @@ Kemono (Humanoid):
 		Sahuagin(?)
 		Murlocs
 
+	Fungi(Flora):
+		Myconids(?)
+		Myriads (?)
+
 Variables:
 	Ghosts:
 		phantoms
@@ -205,6 +209,7 @@ Variables:
 	Void born:
 		Xer'sai
 		Ur'sek
+	
 
 Android (Artificial intelligence):
 	Operating systems (?):
@@ -216,6 +221,7 @@ Android (Artificial intelligence):
 	Robotics (Hybrid, Kemono, Humanoids):
 		Mechanoids:
 		Automatons:
+		droids:
 		Bots:
 
 Fauna:
@@ -285,12 +291,15 @@ Flora:
 		kelp
 
 Mutants:
+	Illuminates(?)
+	terminids(?)
 	Genetic:
 		tyranids(?)
 	Scientific:
 		Rat ogre (hybrid)
 	Natural:
 		Makuta
+		Treants(?)
 		Spriggans (hybrid)
 		Rahkshi
 		Kraata
@@ -343,6 +352,7 @@ other:
 		Golems:
 			Stone
 			Wood
+		Atronach:
 		Animated armor:
 			Glass
 			Steel
@@ -354,6 +364,8 @@ other:
 		Blobs
 		Nymphs(?)
 
+also include other species and races that are available and not listed in this text file, hold to the same standards (criteria (individual & overall) 7.5+ / 75%(?)) and see how they go well together, rating
+allow room for new and changing standards and criterias (140% becomes the new 100% (10/10) that moves the previous 7.5 rating 75% down to 5.5 55% something like that) (?)
 
 (File board) Images & Connected files on character board concept tagging system (approval)
 	Image file (multiple):

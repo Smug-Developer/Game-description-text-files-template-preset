@@ -7,7 +7,9 @@ Grimoires: usually containing spells and crafting recipes
 Scrolls: usually containing spells, important information
 Parchment/Pages/Papers: usually drafts and scribbles sometimes ripped out of books
 Encyclopedia: usually containing documented information on creatures, fauna etc (Habitat, behavior, gender, images, life cycle, how to take it)
-Inscriptions/engravings/carvings: usually carved into material (stone) for durability, markings, spells, riddles, locks, mysteries, graves
+Inscriptions/engravings/carvings/etching/(embossing/emboldering): usually carved into material (stone) for durability, markings, spells, riddles, locks, mysteries, graves
+
+Sigils, runes, seals
 
 Inspect option (Combine with "blank" pages invisible ink only visible use with uv light and or specific spells)
 

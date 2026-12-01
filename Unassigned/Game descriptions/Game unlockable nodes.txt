@@ -9,13 +9,20 @@ Show highlight preview new available (amount, quick select, show biome)
 statistics, points, dimensional, simplified view (grouping, translation to 2D), (tooltip) detailed view, advanced view...
 
 Actions:
-	Actions (movement, long casting spell) (long distance(?))
+	Actions (long casting spell) (long distance(?)) (multiple shorts, preset combination (?))
 	Bonus actions (short casting spell, short attacks) (short distance(?))
 	Reactions (quick short action)...
 	Special (improved?) action (?)
-	Innate action (?)
+	Innate (inner power) action (?)
 	Ancestry action (?)
 	Star sign (Zodiac, astrology, celestial) action (?)
+	Cultural action (?)
+	religious action (?)
+	gender action (?)
+	oath action (?)
+	instinctive action (?)
+	Retrieved by worshippers action (?)
+	divine action (?)
 
 Point unlocks (biomes):
 	Abilities 
@@ -125,6 +132,7 @@ Magic types (biomes):
 	Invisibility/Camouflage
 	Magnetic
 	Transmutation (visual appearances)
+	Telepathy (?)
 	Memoration
 	Incantation (Formulas)
 	Infusion (Lightning swords, Charms, objects, beings)

@@ -1,0 +1,27 @@
+Made available offline, online and or printing
+
+Creature Layout: {Creature layout}
+Background color: {Background color}
+Seperator color: {Seperator color}
+Text color: {Text color}
+
+{Name}
+{Size} {Type} {Species} {Alignment} {Weight}
+{seperator}
+AC: {Armor class}
+HP: {Hit points}
+Spd: {Speed}
+{Seperator}
+{Strength} {Dexterity} {Constitution} {Intelligence} {Wisdom} {Charisma}
+{Seperator}
+Immunities: {Immunities}
+Resistances: {Resistances}
+{Separator}
+Traits: {Traits}
+Skills: {Skills}
+Languages: {Languages}
+Actions: {Actions}
+
+Challenge rating: {Challenge rating}
+
+Tags: {Tags}

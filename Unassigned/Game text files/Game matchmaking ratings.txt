@@ -27,7 +27,7 @@ Rotation:
 	maps
 
 Modes: <Main focus>
-	Standard (campaign) (Turn based each, Predefined limited size)
+	Standard (campaign) (Turn based each (real time, simultaneous, mix(?)), Predefined limited size) (Includes Game master (?))
 	Battle royale
 	Inverted
 	Custom (tournament mode) (persistant units(?) mode multi battles) <Main focus>
@@ -55,6 +55,13 @@ turn timer:
 	End turn button indicator highlight on turn almost over (auto) (short, medium, off)
 
 statistics of the main game (server), affecting other games
+
+turn based modes:
+	real time
+	simultaneous
+	turn based
+	grouped (?) (out of combat real time, in combat turn based & simultaneous grouped, mix(?))
+	mix
 
 Standalone(?) modes (usually multiplayer) (waiting on others (during or loading), games / events(?)):
 	Chat application(s) (Text, Voice, Streaming):

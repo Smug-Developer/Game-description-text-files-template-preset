@@ -7,6 +7,7 @@ Preset:
 	Custom Presets (automaticly add created character to presets)
 	Custom Presets (by modules/modification)
 	Downloadable Presets (?)
+	Preview Recommended, Searchables
 
 Selection:
 	Assign adjustable number values
@@ -24,13 +25,36 @@ Tooltips:
 Race/Species Colors (point based, dice roll(?) like abilities/skills/languages(?))
 	(Optionalities depend on chosen race/species)
 	(Procedurally generate a preview character (Random buttons, add randomness types)) (Official selected preset)
-Hair (Optional)
-Head (Optional)
+Hair (Optional) (presets)
+Head (Optional) (presets)
 Torso
-Arms (Optional)
-Legs (Optional)
+Arms (Optional) (presets)
+Legs (Optional) (presets)
 Ears (Optional) (Symmetrical / Asymmetrical / mirror mode)
-Tails (Optional)
+Tails (Optional) (presets)
+Genitals (Optional) (presets)
+
+Gender (determines genitals):
+	genders:
+		genderless (○)
+		male (♂)
+		female (♀)
+		Mixed combinations:
+			futanari (⚥) (male & female)
+			genderless & male
+			genderless & female
+			genderless & male & female
+	unchanging (cis) gender variant:
+		constant (cis)
+	life cycle staged (trans) genders variants:
+		fluid (trans)
+	transformation types (fluid):
+		body change (magical)
+		self body change (physical)
+
+sexual attraction/orientation/love life:
+	insert gender(s) & amount
+		
 
 attachment styles: 
 	smooth merge
@@ -55,12 +79,13 @@ Ancestry types (how did your character become to be):
 				Outer:
 					Egg
 			Magical:
+			Spiritual:
 	Spore
 	Seed
 	Nothing
 		
 
-stages (1 to 5) (conditional human usually age):
+stages (1 to 5) (conditional human usually age) (life cycle):
 	automatically:
 		adjust by default to stay similar
 	manually:

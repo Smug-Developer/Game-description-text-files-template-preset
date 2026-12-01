@@ -28,7 +28,7 @@ performance and compatibility issues (backwards, future and other branches)
 
 
 Warnings:
-	(Recommended) Age requirements (all age types):
+	(Recommended) Age requirements (all age types) (translate to Human):
 		Minimum 13
 		Maximum 55
 
