@@ -20,8 +20,8 @@ Main focus (Ingame):
 
 Main focus (General):
 	Game playable by multiple species (Humans, AI...)
-	Console (PC)
-	Controllers (Keyboard & Mouse, Xbox 360 type controller)
+	Console (PC, Gaming console) (Recommended warning)
+	Controllers (Keyboard & Mouse, Gaming 360 type controller(xbox)) (Warning recommended)
 	Customizability (Settings, Options, Optimizations, Modifications, Modules, Compatibility)
 	Accessibility (Colorblindness)
 

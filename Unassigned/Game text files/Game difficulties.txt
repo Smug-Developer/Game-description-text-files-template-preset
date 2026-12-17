@@ -5,6 +5,11 @@ Balanced <Main focus> Custom mode <Secondary focus>
 Custom preset modes:
 	Harmless, Simple, (Balanced), Advanced, Death
 
+Sub difficulties (presets):
+	Speedrun (each): Criteria's
+	Advanced: Tactical, Honour
+	Death: Hardcore, Death
+
 Avoid changing statistics for difficulties instead change decision making targeting etc
 difficulty should not affect gameplay, statistics, abilities & story directly
 difficulty affecting chosen personalities(ai) personalities with knowledge of combat, strategies etc

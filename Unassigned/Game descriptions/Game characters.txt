@@ -73,9 +73,10 @@ size categories (unique per species):
 	small
 	medium
 	large
+	huge(?)
 	gigantic
-	massive
 	colossal
+	massive
 
 mass/weight categories (unique per species):
 	very light
@@ -215,9 +216,20 @@ Android (Artificial intelligence):
 	Operating systems (?):
 		T'au, Tau'
 		Atlas(?)
+		Khronos (kronos, chronos, chrome'os)
+		Harmony
+		...
 		Androidless oriented:
-			Human
-			Gender
+			Human oriented:
+				Windows
+			Gender:
+				Linux(?)
+	Computation types (?):
+		Fully simultaneous (all at once)
+		Modular simultaneous (partially, offloaded, distributed)
+		Singular (one by one)
+		Synchrone / Async (timed, coordinated)
+		Connected combined (combination of different computation types e.g. singular synchrone and modular asynchrone)
 	Robotics (Hybrid, Kemono, Humanoids):
 		Mechanoids:
 		Automatons:

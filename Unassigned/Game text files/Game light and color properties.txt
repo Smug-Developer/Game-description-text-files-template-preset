@@ -67,3 +67,19 @@ other color properties:
 
 color mixing between specified amount of colors, color effectiveness and order(weight/transparency, priority)
 hard minimum of 1 color
+
+Assigned gendered colors:
+	Blue male
+	Grey neutral ungendered
+	Pink female
+
+Assigned turn based colors:
+	Blue (You)
+	Green Team/group
+	Yellow/Gold Friends/Ally (conditionally)
+	White neutral biased to (Team)
+	Grey neutral (undecided(?))
+	Black neutral biased to (Opponent(s) team)
+	Brown Opponent friends/ally (conditionally)
+	Red Opponent
+	

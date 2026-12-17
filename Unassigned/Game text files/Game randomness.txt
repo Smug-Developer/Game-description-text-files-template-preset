@@ -38,9 +38,16 @@ sequential/seeded random number generation:
 	usually a list of numbers the sequence/seed always creates the same list of randomly chosen numbers in that order
 	the seed is usually a chosen number, a string of letters and numbers and signs are transformed into a number
 	game engine, language, code or math is of no importance in received results, the seed always creates the same result
+	(Stable(forced), Adjustable, Avoidance, Break, Magnetic, Algorithmic modes) stable default
 	it is possible that there are more than one randomly chosen numbers at once that are then sorted randomly by seed
-	by default it is the same seed that is used to generate the sequence
-	seed "DefaultSeed12345!", result: [9,2,7,5,6,...]
+	by default it is the same seed that is used to generate the sequence, sequence of generic randomly generated numbers or mixed...
+	Seed "DefaultSeed12345!"
+	Sequence generic randomly generated numbers:
+		e.g. result: [[generic], [generic], [generic]...]
+		e.g. result: [9,2,7,5,6,...]
+		e.g. result: [[9],[8,3,5],[278],[0],...]
+	Sequence of mixed (Algorithmic) randomly generated numbers:
+		e.g. [[generic],[skewed],[ranged]]
 
 ranged random number generation:
 	usually numbers between predefined numbers (minimum and maximum)
@@ -60,13 +67,15 @@ physics random number generation:
 	Environmental & actions
 	Rolling a dice, coin flip (8 dice types: D2, D4, D6, D8, D10, D12, D20 (0/1 to 20, (largest number is 20)), D100 (percentile))
 	Rolling a 20, 1 or 0 is sometimes considered a "Critical" roll with something more detailed or specific happening (optional guaranteed success or fail, or added modifier)
-	(a dice coming to a stop on its side (tilted) or not equal side is considered a 0, breaking is an error (new dice roll again) and not stopping before limited time (1 minute default) (distance 5 meter default) (floating magnet, dice not coming to a stop etc) is also considered an error
+	a dice coming to a stop on its side (tilted) or not equal side is considered a 0, breaking is an error (new dice, roll again) and not stopping before limited time (1 minute default) (distance 5 meter default) (floating magnet, dice not coming to a stop...) is also considered an error (default, video games)
+	for simplicity a dice coming to a stop on its side (tilted) usually means reroll instead of 0 (default, tabletop games)
+	also option for critical neutral (10.5, tabletop video games(?))
 
 magic random number generation:
 	Self learning & thoughts (image, language, shapes)
 	
 reaction random number generation:
-	Selective & action & enviremental
+	Selective & action & environmental
 
 spiritual/ethereal random number generation:
 

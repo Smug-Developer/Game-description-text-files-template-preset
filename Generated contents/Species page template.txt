@@ -1,0 +1,47 @@
+Layout: creature
+Tags: 
+
+Information:
+	Name: 
+	Species:
+	Size:
+	Alignment:
+
+Ability scores:
+	Strength:
+	Dexterity:
+	Constitution:
+	Intelligence:
+	Wisdom:
+	Charisma:
+
+Challenge rating:
+Languages:
+Senses:
+Speed:
+Initiative:
+
+Traits:
+
+Skills:
+
+Actions:
+
+Description:
+	Preferences:
+	Movement:
+	Behaviour:
+
+Life cycle:
+
+Gender(s):
+
+Habitat:
+
+Factual Lore:
+
+Fabricated Lore:
+
+Images:
+
+Videos:

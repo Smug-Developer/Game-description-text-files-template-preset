@@ -29,6 +29,7 @@ lobby status, lobby type, lobby name, host display name, current/maximum slots, 
 Refresh (cooldown)
 host, join, join with code, lobby info (more specific details)
 
+Simple join enter leave system for finding acceptable games
 
 (as modules(?))
 Controlled by (Label/Indicator):

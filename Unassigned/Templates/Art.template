@@ -1,0 +1,52 @@
+Art dimensions:
+	2D
+	3D
+	4D
+
+Environment dimensions (space, visual, displayed):
+	2D
+	3D
+	4D
+
+Art styles:
+	Ascii
+	Low poly
+	High poly
+	Detailed
+
+Art performance (impact) rankings (art style & art dimension, shader):
+	S, blue, desired
+	A, green, very good (optimized, excellent)
+	B, green, good
+	C, yellow, medium
+	D, red, poor
+	E, red, very poor (acceptable)
+	F, brown, undesired (hidden)
+	X, grey, unassigned (hidden)
+
+Computation types:
+	
+
+Rendering types:
+	
+
+Storage types:
+	permanent cached storage
+	smart cached storage
+	temporary cached storage
+	cacheless storage
+
+Storage access (delivery) types:
+	Local storage (client side)
+	Server storage (server side)
+
+Storage performance ranking (size & delivery):
+	S, blue, desired
+	A, green, very good (optimized, excellent)
+	B, green, good
+	C, yellow, medium
+	D, red, poor
+	E, red, very poor (acceptable)
+	F, brown, undesired (hidden)
+	X, grey, unassigned (hidden)
+

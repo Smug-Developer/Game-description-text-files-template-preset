@@ -2,7 +2,7 @@ types of controllers recommended usage
 
 Options:
 	Keyboard & mouse (built in) (24 buttons/keys not including combinations (*3+))
-	wired controller (360 stick type controller, xbox 360 controller) (built in)
+	wired controller (gaming 360 stick type controller, xbox 360 controller) (built in)
 	touch input (Official recommended module)
 	VR controller (Official module)
 	audio input (module or modification)
@@ -51,3 +51,10 @@ Game input:
 Overlay input:
 	Inventory input:
 	Menu input:
+
+Controller types:
+	Gaming Keyboard & Mouse controller (Computer, pc)
+	Gaming 360 type controller (xbox, windows) (controlling characters and gameplay)
+	Gaming 360 type transmitter controller (windows, rc cars, radio link) (controlling vehicles and gameplay)
+	Gaming Grid type controller (playstation)
+	

@@ -1,0 +1,149 @@
+Template for multiple different ranking types
+
+Art performance (impact) rankings (art style & art dimension, shader):
+	S, blue, desired
+	A, green, very good (optimized, excellent)
+	B, green, good
+	C, yellow, medium
+	D, red, poor
+	E, red, very poor (acceptable)
+	F, brown, undesired (hidden)
+	X, grey, unassigned (hidden)
+
+Storage performance ranking (size & delivery):
+	S, blue, desired
+	A, green, very good (optimized, excellent)
+	B, green, good
+	C, yellow, medium
+	D, red, poor
+	E, red, very poor (acceptable)
+	F, brown, undesired (hidden)
+	X, grey, unassigned (hidden)
+
+Tier classifications (ranking) (Rarity & Current state condition) (similar to 5 star review systems) (+-):
+	S S Gold, yellow
+	A A Purple
+	B B Blue
+	C C Green
+	X D Orange
+	  E Red
+	  F Brown
+	  X Grey
+	  Unassigned Black
+	Description:
+		S to F functioning state
+		X broken
+		Unassigned No rarity, state or unknown
+
+Rating trophies or plaques (divisions (ranks) & sub divisions):
+	Simple (Trophies, necklace(coin), Physical):
+		Bronze (3rd place)
+		Silver (2nd place)
+		Gold (1st place)
+	Advanced (Video games):
+		Materials:
+			Wood
+			Bronze, copper
+			Iron, steel
+			Silver
+			Gold
+			Platinum
+			Emerald
+			Titanium(?)
+			Diamond
+			Unassigned
+		Titles (names):
+			Rookie
+			Novice
+			Veteran
+			Champion
+			Legend
+			Master
+			Grandmaster
+			Challenger
+		Items:
+			S
+			A
+			B
+			C
+			D
+			E
+			F
+			X
+
+Rarity (item rarity ranking):
+	0  No rarity (Nothing, default, (anomaly) error, should always have rarity assigned)
+	1  Basic    (Pale)
+	2  Standard (Pale)
+	3  Common   (Pale)
+	4  Uncommon (Pale)
+	5  Epic     (Vibrant)
+	6  Rare     (Vibrant)
+	7  Exotic   (Vibrant)
+	8  Legendary(Vibrant)
+	9  Mythical (Vibrant & Holographic)
+	10 Unique   (Vibrant & Lenticular & Shine)
+	11 Unitary  (Vibrant & Lenticular & Holographic)
+	12 Divine   (Vibrant & Lenticular & Shine)
+	13 Attuned  (Vibrant & Shine & Color changing (mood(?)))
+
+Item compatibility rating:
+	1 to 10
+
+Item aesthetics (fashion) rating:
+	1 to 10
+
+Item condition rating:
+	Perfect:
+		10
+	New:
+		8, 9
+	Used:
+		5, 7
+	Worn:
+		1, 4
+	Shabby:
+		0, -0
+	Damaged:
+		-1, -4
+	Broken:
+		-5, -7
+	Unusable:
+		-8, -9
+	Destroyed:
+		-10
+	Unknown:
+		X
+
+Card grading (condition):
+	10 Pristine
+	9 mint
+	8 near mint
+	7 good
+	6 decent
+	5 faif
+	4 fair
+	3 poor
+	2 very poor
+	1 damaged
+	0 unrated
+
+"Package rating":{
+	"Perfect": "Original packaging"
+	"Opened": "Package has been opened"
+	"Damaged": "Package has been damaged"
+	"Destroyed": "Packaged has been destroyed"
+}
+
+Work grading:
+	A to F
+	10 to 1
+	1 to 6
+
+Difficulty ranking:
+	Harmless:
+	Balanced:
+	Advanced:
+		Tactical, for honour
+	Death:
+		hardcore, death

@@ -150,15 +150,21 @@ Special properties:
 	Pale (Rarity up to 5, 4-, pale colors)
 
 Tier classifications (Rarity & Current state condition) (similar to 5 star review systems):
-	S S
-	A A
-	B B
-	C C
-	X D
-	  E
-	  F
-	  X
-	  Unassigned
+	S S Gold, yellow
+	A A Purple
+	B B Blue
+	C C Green
+	X D Orange
+	  E Red
+	  F Brown
+	  X Grey
+	  Unassigned Black
 S to F functioning state
 X broken
 Unassigned No rarity, state or unknown
+
+Gear score rating (?):
+	Armor:
+		weight
+		flexibility
+		statistics...

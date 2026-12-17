@@ -26,7 +26,7 @@ songs iterations(?)
 
 Incomplete defined constant numbers that are used more often in mathematics:
 	(Negative, Positive) Pi number:
-		Symbol: π
+		Symbol: π, something about T tau twice pi or something 6.28318531... (compact?)
 		Predictive: Unknown (Pattern predictive), new pi addition (amount of) newly created creations from nothing(?)
 		Known: (link to access number) (most numbers after the decimal, at the moment of access) (Optimal, most accurate)
 		Snapshot: 3.1415926535 8979323846 2643383279 5028841971 6939937510

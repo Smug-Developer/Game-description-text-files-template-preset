@@ -1,28 +1,30 @@
 Items acquirable in dungeons, combat crafting etc
 
-	Book types:
-Tomes: lore or history
-Simple Books: playful, learning information or fantasy, tales
-Grimoires: usually containing spells and crafting recipes
-Scrolls: usually containing spells, important information
-Parchment/Pages/Papers: usually drafts and scribbles sometimes ripped out of books
-Encyclopedia: usually containing documented information on creatures, fauna etc (Habitat, behavior, gender, images, life cycle, how to take it)
-Inscriptions/engravings/carvings/etching/(embossing/emboldering): usually carved into material (stone) for durability, markings, spells, riddles, locks, mysteries, graves
+Book types:
+	Tomes: lore or history
+	Simple Books: playful, learning information or fantasy, tales
+	Grimoires: usually containing spells and crafting recipes
+	Scrolls: usually containing spells, important information
+	Parchment/Pages/Papers: usually drafts and scribbles sometimes ripped out of books
+	Encyclopedia: usually containing documented information on creatures, fauna etc (Habitat, behavior, gender, images, life cycle, how to take it)
+	Inscriptions/engravings/carvings/etching/(embossing/emboldering): usually carved into material (stone) for durability, markings, spells, riddles, locks, mysteries, graves
 
 Sigils, runes, seals
 
 Inspect option (Combine with "blank" pages invisible ink only visible use with uv light and or specific spells)
 
+Differences in appraise, identify, assess, evaluate, analyze, inspect, check...
+
 Item namings: see game namings
 
 Distribution (based on Nation/Kingdom/Empire, custom optional):
-Luck
-Random
-Voting (Participated)
-Participation (Damage, healing done, (usefulness of) enchantments applied etc)
-Speed (first one gets it)
-Deception
-simple small game
+	Luck
+	Random
+	Voting (Participated)
+	Participation (Damage, healing done, (usefulness of) enchantments applied etc)
+	Speed (first one gets it)
+	Deception
+	simple small game
 
 Effect:
 	Portable storage
