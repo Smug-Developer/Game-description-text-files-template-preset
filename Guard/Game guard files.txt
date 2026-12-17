@@ -1,3 +1,4 @@
+Moderation tools, moderation system
 Game guard (Rule set, official custom default) (also known as game security, cyber security, anti hacking and anti cheat (not relationship type))
 	Avoid:
 		Cross application guarding ((privacy) invasive)
@@ -7,16 +8,18 @@ Game guard (Rule set, official custom default) (also known as game security, cyb
 		tribunal
 		recording (data)
 		data playback (data playback automated position, collision checks)) (chat frequency)
-	Optional Security (game breaking, undesired results, harmful):
-		real money trading (ingame items for real money by unofficial provider)
+	Optional Security (game breaking, undesired results, harmful, potential elevated risks):
+		real money trading (ingame items for real money by unofficial provider, tools...)
 		win trading
 		boosting
 		sabotaging
 		inting (losing on purpose)
 		botting
 		auto clicker
+		suspicious account acquiring (selling, hostile takeover)
 		scripting
 		metagaming, Accessing important hidden/restricted data during (realtime) gameplay (code, files)
+		enhancers/doping (limited?)
 		unsafe links
 		(age) inappropriate content
 		harmful behavior (threats)
@@ -26,7 +29,7 @@ Game guard (Rule set, official custom default) (also known as game security, cyb
 		undesired cross application interactions
 	Restrictions:
 		timeouts
-		quarantine (overlapping(?))
+		quarantine (overlapping(?)) (everyone quarantined by default)
 			oblivious
 			knowing
 			having
@@ -38,9 +41,9 @@ Game guard (Rule set, official custom default) (also known as game security, cyb
 		market
 		spectating
 
-Extras
+Extras (optional security, hidden)
 	Description
-	Reasonings
+	Reasonings (notification on attempted login)
 	Tag system
 	Unban system
 	Identifying
@@ -52,6 +55,7 @@ Extras
 	threat assesments and severity including glitch / bugs / errors depending on certain criterias
 	vulnerability assesments
 	actively taking advantage of glitch / bugs / errors like duping (duplicating items)
+	request permission (permissive approval security)
 
 Game modes (entire game, all game modes guarding):
 	Offline (verify upon going online, stay offline option)
@@ -60,4 +64,4 @@ Game modes (entire game, all game modes guarding):
 	Ranked (more strict)
 	Custom (custom rule sets, mode specific)
 
-Rule sets usually more loosely defined and room for error for tabletop, casual, singleplayer games...
+Rule sets usually more loosely defined and room for error for irl (in real life) tabletop, casual, singleplayer games...

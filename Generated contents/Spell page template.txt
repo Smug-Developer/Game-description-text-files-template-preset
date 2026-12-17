@@ -1,0 +1,14 @@
+Name:
+Magic type:
+Casting time:
+Range:
+Target
+Components:
+Duration:
+Classes:
+Spell slot:
+Effects:
+Description:
+
+Factual lore:
+Fabricated lore:

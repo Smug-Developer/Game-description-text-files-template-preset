@@ -1,0 +1,29 @@
+filtering levels
+
+word filtering (censoring):
+	0 no filter
+	1 scramble, randomized
+	2 vowels replaced with *
+	3 word replaced with *
+
+image filtering (censoring):
+	0 no filter
+	1 out of place image with "censored" text
+	2 removal of large specified area
+	3 blurring, pixelated
+	4 black bars, small specific areas
+
+percentage filter(treshold):
+	Simple:
+		available: 0% - 100%
+		minimum treshold level:
+			soft: 5%
+			hard: 3%
+		maximum treshold level:
+			soft: 100%
+			hard: 100%
+	Advanced:
+		temporary (new until adjusted):
+			140% (100+%)
+		removed:
+			-10%

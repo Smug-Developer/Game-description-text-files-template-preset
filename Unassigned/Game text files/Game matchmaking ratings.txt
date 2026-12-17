@@ -8,8 +8,8 @@ multiplayer and co-op companions (custom and or ai(s)(personalities))
 commitment & availability rating, committed to playing untill finished, dedicated cross platform friendslist (played with, simple add)
 
 Casual:
-	offline hidden rating (not shown ingame)
-	online hidden rating (not shown ingame)
+	offline hidden rating/level (not shown ingame)
+	online hidden rating/level (not shown ingame)
 
 Ranked:
 	online rating (semi hidden shown as Trophies or plaques)
@@ -82,3 +82,46 @@ Standalone(?) modes (usually multiplayer) (waiting on others (during or loading)
 	Idlegame (2D, 3D)
 	Sidescrollers
 	
+Rating trophies or plaques (divisions (ranks) & sub divisions):
+	Simple (Trophies, necklace(coin), Physical):
+		Bronze (3rd place)
+		Silver (2nd place)
+		Gold (1st place)
+	Advanced (Video games):
+		Materials:
+			Wood
+			Bronze, copper
+			Iron, steel
+			Silver
+			Gold
+			Platinum
+			Emerald
+			Titanium(?)
+			Diamond
+			Unassigned
+		Titles (names):
+			Rookie
+			Novice
+			Veteran
+			Champion
+			Legend
+			Master
+			Grandmaster
+			Challenger
+		Items:
+			S
+			A
+			B
+			C
+			D
+			E
+			F
+			X
+
+Leveling system(s) (acquiring and or losing experience points):
+	Character(s), Account Profile
+	game master
+	checkpoint
+	quest
+	achievements
+	individually (combat...)

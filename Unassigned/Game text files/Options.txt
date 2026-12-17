@@ -1,7 +1,7 @@
-Optimal / at moment of selection (best quality settings, uncapped (144+) frames per second)
-Custom / Recommended / auto adjusted (ultra 144 frames per second)
-Default selected / preset (high 120 frames per second)
-Fallback / Standard (medium, 60 frame per second)
+Custom+ / Optimal at moment of selection (best quality settings, uncapped (144+) frames per second)
+Recommended / auto adjusted (ultra 144 frames per second)
+Default / Standard selected / preset (high 120 frames per second)
+Fallback (medium, 60 frame per second)
 Minimal requirements (low, 30 frames per second)
 
 Default language

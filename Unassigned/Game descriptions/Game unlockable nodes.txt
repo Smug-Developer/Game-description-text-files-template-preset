@@ -93,6 +93,48 @@ Crafting:
 	Robotics
 	Consumables (Brewing, Cooking, Mixing) (Potions/Edibles) (over consumption)
 
+Binding types:
+	Contract:
+		Conditions:
+			Authenthic
+			Atleast partially read and understood (20%)
+			Signed by choice
+		Consequences:
+			Atleast partially understood (20%)
+		Clauses:
+			Terminated, revoked or destroyed at any time by participants
+			Must include clauses
+		Legally:
+			Must be compatible with local (legal) law(s) between involved participants
+		Magically:
+			Requires to be magically enforceable (magical law)
+	Pact (magical contract):
+		Conditions:
+			Atleast partially understood (75%)
+			Enacted by choice
+		Magically:
+			(Physically, or magically) Enacted
+	Oath:
+		Magically:
+			Requires full understanding (100%) of the oath, consequences conditions and bindings...
+
+learned skill, knowledge and chance, memory (conditional area environments ...) of casting magic at full power (chance based difficulty)
+learned skill, knowledge, chance, immunities, protections and ongoing magical spells and enchantments... of target being affected by the casted magic (chance based accuracy, chance based affection)
+Magic casting types (spell, dispell, enchantments...):
+	Channeling
+	Ritual
+	Thought
+	Requirements:
+		items (wands (selection of spells only castable with)..., sword infused with magical aura...)
+		trinkets
+		totems
+		scrolls
+		speech
+		movement
+		mixtures
+		creams
+		ingestion
+
 Magic types (biomes):
 	Heat
 	Plasma/Electrical

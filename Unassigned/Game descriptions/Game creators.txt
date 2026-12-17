@@ -2,22 +2,25 @@ Divine(s) assigned/chosen/acquired(?):
 Creator(s) of special items, abilities, spells, species, languages...
 
 Deity(ies):
-Creator(s) of special buildings, objects, decorations, travel between worlds, time, seasons, cycles(day/night), deaths, guidance (quests, faith/religious trades/offerings)...
+Creator(s) of special buildings, objects, decorations, travel between places & worlds, time, seasons, cycles(day/night), deaths, guidance (quests, faith/religious trades/offerings)...
 
 Soul(s):
-Creator(s) of the realm, dimensions, universe, worlds, planets, continents, areas, characteristics and characters...
+Creator(s) of the worlds, universes, realms, dimensions, planets, continents, areas, characteristics and characters...
 
 Soul(s) types:
 	Main
-	Proxy (Temporary, similar)
+	Proxy (Temporary, similar, compatibility)
 	Protective (Permanent or Temporary, similar)
 
-Hearth types:
+Heart types:
 	Soul
-	Character
-	Proxy
+	Character (Temporary, similar, limited, compatibility)
+	Proxy (Temporary, similar, limited, compatibility)
 
-(temporary, similar) personalities
+Characteristic types:
+	Character (Temporary, similar, limited, compatibility)
+
+((acquired) temporary, similar, limited, compatible) personalities
 
 also referred to as God(s):
 	Nothing: undefined

@@ -32,3 +32,6 @@ ingame statistics (benchmarking):
 		storage (ram, nvme, ssd, hdd)
 
 performance hardware utilization
+
+automatic compatibility detection, error detection and handling
+manual on request (privacy invasive, automatic(?))

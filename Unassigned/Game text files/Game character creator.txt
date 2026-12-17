@@ -22,6 +22,17 @@ Tooltips:
 		Ears apply +20 beauty/attractiveness from the perspective of certain species (humans)
 		Ears remove -X points from selection points (race/species/limb(?))
 
+Hearing properties:
+	Sensing (vibrations) / Physical (ears, sound waves)
+	Range (hearing frequency range)
+	Extras (effects increased moods...)
+
+Vision properties:
+	Magical (perceiving colors, waves instead of objects(?)) / Physical (eyes)
+	Range (brightness perception (very dark green, perceived as black) colors overlapping...)
+	Extras (dark/night vision...)
+
+Create:
 Race/Species Colors (point based, dice roll(?) like abilities/skills/languages(?))
 	(Optionalities depend on chosen race/species)
 	(Procedurally generate a preview character (Random buttons, add randomness types)) (Official selected preset)
@@ -39,11 +50,14 @@ Gender (determines genitals):
 		genderless (○)
 		male (♂)
 		female (♀)
+		...
 		Mixed combinations:
 			futanari (⚥) (male & female)
+			Shemale (female & male)
 			genderless & male
 			genderless & female
 			genderless & male & female
+			...
 	unchanging (cis) gender variant:
 		constant (cis)
 	life cycle staged (trans) genders variants:
@@ -112,11 +126,12 @@ choices after creation (also) determine (special specific points, grouped points
 	languages, abilities, perks, skills, statistics, traits
 	locations, quests, class types, titles, deities, gods...
 
-Assigned:
+Assigned / Choose:
 	Heart
 	Soul(s)
 	Personality(s)
 	Characteristic(s)
+	Deity(s)
 
 Attainable titles (Automatic(?)) (chosen/(most) used paths, abilities, weapons) Shown by percentages? 80% fighter, 30% Knight 50% Warlock (25% weightings?)(?):
 	Class (items statistics abilities skills):
@@ -169,7 +184,7 @@ Attainable titles (Automatic(?)) (chosen/(most) used paths, abilities, weapons) 
 		Kiter
 		Tank
 		Healer
-		Distractions
+		Distractionist
 		Area of effect
 		Crowd control (immobilizing/incapacitating)
 		Protections
